@@ -2,6 +2,8 @@
 
 _Assemble an .htaccess file from a base file and an arbitrary number of modules_
 
+![Diagram: module files next to the base .htaccess become htmodules: blocks in it. A block is replaced, appended or removed with its module file, and blocks without the prefix stay untouched.](docs/htmodules.svg)
+
 ---
 
 This library will parse a base `.htaccess` file and attempt to
